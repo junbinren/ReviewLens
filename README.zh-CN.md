@@ -4,13 +4,19 @@
 
 ReviewLens 是一个面向计算机系统研究的 Codex 审稿 Skill。它既能读论文，也能反过来审查评语是否中肯。支持中文和英文，覆盖体系结构、EDA、AI 系统、存储和端侧部署等方向。
 
-**v0.3 · 公开试用版**  ·  [English](README.md)  ·  [试读一篇虚构短文](examples/paper-review/paper.md)  ·  [保密边界](docs/privacy.md)
+**v0.4 · 公开测试版**  ·  [English](README.md)  ·  [下载 v0.4](https://github.com/junbinren/ReviewLens/archive/refs/tags/v0.4.zip)  ·  [试读一篇虚构短文](examples/paper-review/paper.md)  ·  [保密边界](docs/privacy.md)
 
 ## 默认使用 Full Review
 
 说“帮我审一下这篇论文”就会得到完整七栏评审。优缺点简表用于定位，主讨论先交代评审取舍，再按顺序分别展开每条优点和缺点。审自己的投稿草稿时，正式评语之后单独列出修改优先级。只有明确要求快速初筛时才使用 Quick Review。
 
-v0.3 增加了对可行替代方案、消融组合、系统成本和贡献独立性的核查。精简套话时保留会影响判断的对照、复算和反证。
+## v0.4 新增能力 · 研究价值与论文叙事评审
+
+**假设所有技术结果都成立，这项工作改变了什么决策或认识？** 完整评审会在主讨论中回答这个问题。对照开篇、主图和全文，区分研究价值有限、重要性尚未证明、设计缺乏理由和关键贡献被埋没。继续核查可行替代、消融组合、系统成本和贡献独立性。
+
+审自己的草稿时，私人建议包含 **论文叙事与贡献定位**，给出有证据支撑的开篇思路、适合前移的观察，以及主图应讲清的差异。哪些可以直接改写、哪些仍需补证，会分别说明。
+
+可以试试新增的[一位报警记录器练习](examples/alarm-order/input.md)。四篇短文给出相同的技术结果，现场条件各不相同。看看哪些条件会改变你的判断。
 
 ## 一条评语是怎么改出来的
 
@@ -41,7 +47,7 @@ v0.3 增加了对可行替代方案、消融组合、系统成本和贡献独立
 
 **无需安装即可试读。**
 
-1. 在 GitHub 选择 **Code → Download ZIP** 并解压，或运行 `git clone https://github.com/junbinren/ReviewLens.git`。
+1. 下载并解压 [v0.4 压缩包](https://github.com/junbinren/ReviewLens/archive/refs/tags/v0.4.zip)，或运行 `git clone --branch v0.4 --depth 1 https://github.com/junbinren/ReviewLens.git ReviewLens-v0.4`。
 2. 在 Codex 中打开包含这份 README 的目录，先读 [Skill 入口](skills/reviewlens/SKILL.md) 和 [保密规则](docs/privacy.md)。
 3. 新开一个会话，发送下面这段话。
 
@@ -57,9 +63,11 @@ examples/stencil/input.md 中的虚构论文。
 
 **长期使用**时，只需把 [reviewlens 文件夹](skills/reviewlens/) 整体复制到当前 Codex 配置的技能目录，保留其内部结构。例如，若使用 `~/.codex/skills/`，入口应位于 `~/.codex/skills/reviewlens/SKILL.md`。复制前先检查有无同名目录，避免覆盖自己的版本。必要时开启新会话，用 `$reviewlens` 调用。
 
+**从 v0.3 升级**时，请先备份个人改动，再更新整个技能目录。检查 `SKILL.md` 标注的版本为 v0.4，并确认包含新增的 `references/narrative.md`。
+
 Skill 只有 Markdown 和 YAML 文件，不附带可执行脚本、服务器、模型后端、密钥或遥测模块。读取文档依赖当前环境已有的能力，无需为本项目单独配置 API Key。
 
-## 七组练习
+## 八组练习
 
 所有输入、数据和参考答案均为本项目独立虚构。可以先形成自己的判断，再与参考答案对照。
 
@@ -72,12 +80,16 @@ Skill 只有 Markdown 和 YAML 文件，不附带可执行脚本、服务器、�
 | 进阶复核，两班遥测 | [摘录和待核评语](examples/transit/input.md) | [逐条复核](examples/transit/expected.md) |
 | 进阶复审，布线任务修订包 | [修订与回复](examples/routing-reply/input.md) | [作者可见反馈](examples/routing-reply/expected.md) |
 | 进阶选型，野外记录仪 | [部署要求](examples/field-recorder/input.md) | [选型分析](examples/field-recorder/expected.md) |
+| 研究动机，同一装置的四种现场条件 | [一位报警记录器](examples/alarm-order/input.md) | [价值判断与改写](examples/alarm-order/expected.md) |
 
-想做盲测时，请开全新会话，只给 Skill 自身的四个文件和相应输入。不要让测试会话读取项目首页、其他说明或参考答案。交卷后再查阅[v0.2 历史测试记录](docs/blind-tests.md)。
+想做盲测时，请开全新会话，只给 Skill 自身的五个文件和相应输入。不要让测试会话读取项目首页、其他说明或参考答案。交卷后再查阅[v0.2 历史测试记录](docs/blind-tests.md)。
 
-安装后也可以在本目录中试用以下两条指令。
+安装后也可以在本目录中分别试用以下指令。
 
 ```text
+$reviewlens 只读 examples/alarm-order/input.md 和 Skill 的规则，
+评估四篇短文的研究动机、贡献和主图。
+
 $reviewlens 用中文完整评审 examples/paper-review/paper.md。
 核对文中两项主张，只读指定输入，不自行设定评分量表。
 
@@ -96,10 +108,10 @@ examples/review-comparison/b.md。先按原约束判断，再把内存上限
 - [v0.2 盲测记录与局限](docs/blind-tests.md)
 - [评审原则和写法](docs/review-principles.md)
 - [数据处理边界](docs/privacy.md) · [安全问题反馈](SECURITY.md)
-- [技术证据核查](skills/reviewlens/references/evidence.md) · [评语格式](skills/reviewlens/references/comments.md)
+- [研究价值与叙事](skills/reviewlens/references/narrative.md) · [技术证据核查](skills/reviewlens/references/evidence.md) · [评语格式](skills/reviewlens/references/comments.md)
 
 ## 来源与许可
 
 审稿方法受到 [mikutyan4/P-Accept](https://github.com/mikutyan4/P-Accept) 启发，包括无分数初读、证据复核和改变阅读顺序后再比较。ReviewLens 可以独立使用，不附带或调用该项目的程序。
 
-ReviewLens 的原创内容采用 [MIT 许可证](LICENSE)。发布内容与测试范围详见[发布检查清单](docs/release-checklist.md)。
+v0.4 参考的写作与图表资料列在[审稿流程](docs/methodology.md)中。ReviewLens 的原创内容采用 [MIT 许可证](LICENSE)。发布内容与测试范围详见[发布检查清单](docs/release-checklist.md)。

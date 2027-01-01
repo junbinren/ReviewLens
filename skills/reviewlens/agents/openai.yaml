@@ -1,4 +1,4 @@
 interface:
   display_name: "ReviewLens"
-  short_description: "Full reviews of systems papers and evidence-based critiques"
-  default_prompt: "Use $reviewlens to review the authorized manuscript and discuss the evidence behind each major judgment."
+  short_description: "Assess research value, motivation, narrative and evidence"
+  default_prompt: "Use $reviewlens to review my draft, explain why its contribution matters and assess how well the paper supports it."

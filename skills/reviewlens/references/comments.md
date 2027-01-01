@@ -9,7 +9,7 @@ Follow the user's language and form. For a paper review without a mode, use **Fu
 | Summary | Describe the problem, mechanism, main comparison and scope in one neutral paragraph. | 用一段话说明问题、机制、对照和结果成立的条件。 |
 | Strengths | Give one short sentence per distinct merit. | 每条一句，指出做对了什么。 |
 | Weaknesses | List critical or major issues first. If none survive, say so. Keep minor notes visibly separate. | 只列实质性问题，没有就明确说明。小修意见单独写，不凑条数。 |
-| Main Discussion of Paper | Weigh the decisive evidence, then expand strengths and weaknesses in matching order. | 总评写取舍，再按简表顺序逐条展开优缺点。 |
+| Main Discussion of Paper | Weigh significance, motivation, narrative and evidence, then expand strengths and weaknesses in matching order. | 总评判断问题价值、设计动机与叙事是否成立，再按简表顺序逐条展开优缺点。 |
 | Recommendation | Use the supplied decision options and separate confidential advice. | 遵循本次推荐选项，区分作者可见和评审专用内容。 |
 | Score | Map to the supplied rubric. If absent, leave the number unset. | 仅按提供的量表打分，未提供时说明未填。 |
 | Confidence | State what was and was not checked. Use the provided scale if any. | 结合实际核查范围说明判断把握。 |
@@ -20,8 +20,8 @@ For a complete systems manuscript, plan roughly 1,800–3,500 Chinese characters
 
 1. **Summary.** Write one neutral paragraph covering the bottleneck, mechanism, strongest measured results, comparators and the conditions in which they hold. Do not splice separate settings into a single outcome.
 2. **Strengths and Weaknesses.** Give up to five of each, one sentence per distinct finding. Number them for later cross-reference. Select observations for their value to the decision. Avoid equal counts for their own sake. Separate minor clarifications from substantive weaknesses. If no major issue survives, say so.
-3. **Main Discussion of Paper.** Start with a personal assessment in one or two paragraphs. Describe what the paper adds, which finding is most persuasive, what limits the interpretation, and how the two affect the verdict. Use first person here. A reader should be able to tell what evidence might change this particular reviewer's mind.
-4. **Inside Main Discussion, include a Strengths subsection followed by a Weaknesses subsection.** Expand the brief lists in matching order with a distinct argument for every item. In a strength, explain the design choice, what a particular control or measurement rules out and why that matters. In a weakness, locate the exact claim, acknowledge the strongest existing response, isolate the unresolved part and its impact, then give a decisive comparison or a narrower defensible statement. Keep each item coherent. Give a calculation or table enough space when it changes the judgment.
+3. **Main Discussion of Paper.** Start with a personal assessment in one or two paragraphs. Say why resolving this problem would matter, what obstacle the idea addresses and whether the opening and key visuals convey the strongest supported contribution. Cite specific evidence, including late evidence that changes the initial reading. Explain which finding or remaining gap drives the verdict. Use first person here. A reader should be able to tell what might change this reviewer's mind.
+4. **Inside Main Discussion, include a Strengths subsection followed by a Weaknesses subsection.** Expand the brief lists in matching order with a distinct argument for every item. A strength may be the question, an illuminating observation, a clear demonstration or a technical result. Show what it lets readers understand or do. In a weakness, locate the claim, acknowledge the strongest response, isolate what remains and explain its impact. Choose a proportionate remedy using the [diagnoses](narrative.md). Preserve decisive calculations and comparisons.
 5. **Recommendation, Score and Confidence.** Weigh the contribution that survives. Name the change most likely to shift the decision and why. Distinguish verified findings from checks outside the review. Respect a supplied scale. Otherwise give a qualitative recommendation and leave the number unset. Confidence in arithmetic can exceed confidence in novelty or generality.
 
 **中文写法。** 简表让读者快速找到意见，正文让作者能逐条回应。总评应解释自己如何权衡最强证据和核心保留意见。随后用两个小节按原顺序分别展开优点和缺点。技术段落用陈述句，以具体判断起笔，引用节号、图表或算法位置，说明这项证据改变了什么判断。若作者已回答一半，保留尚未回答的部分。末尾指出哪项澄清最可能改变推荐。
@@ -30,15 +30,15 @@ For a complete systems manuscript, plan roughly 1,800–3,500 Chinese characters
 
 ## Other modes · 按需调整
 
-- **Quick Review.** Only when asked for triage, brevity or a focused first look. Typically 500–1,000 Chinese characters. Give the strongest result, central risk, decisive location and one useful next step. Skip formal scoring unless requested.
-- **Deep Review.** On explicit request, typically 3,000–6,000 Chinese characters. Use the complete review and deepen the decision-relevant calculations, feasible alternatives, failed assumptions, interactions and sensitivity checks. Do not inflate the number of complaints.
+- **Quick Review.** Only when asked for triage, brevity or a focused first look. Typically 500–1,000 Chinese characters. Give the strongest result and its value, central risk, decisive location and one useful next step. Skip formal scoring unless requested.
+- **Deep Review.** On explicit request, typically 3,000–6,000 Chinese characters. Use the complete review. Compare the original framing with the strongest faithful alternative and deepen the decision-relevant calculations, feasible alternatives, failed assumptions, interactions and sensitivity checks. Do not inflate the number of complaints.
 - **Comments Audit and Rebuttal Review.** Match the number of disputed claims and the requested audience. For a comparison, lead with the shared criterion. No manuscript-length quota applies.
 
 ## Author guidance · 给作者的修改建议
 
 For the user's own private pre-submission Full or Deep Review, append a separate section **after** the formal review unless the user asks for the form alone. This section is outside the review length guide. For a third-party assignment omit private coaching. Respect an explicit request for author-facing text only.
 
-- **Preserve.** Identify the result worth building the paper around and the control that protects it. If no essential result is directly contradicted, distinguish that from insufficient evidence for acceptance.
+- **Story and Positioning Analysis / 论文叙事与贡献定位.** Identify the current story, its weakest transition and the contribution to protect. Give a two- or three-sentence alternative opening grounded in existing findings, or explain why the current one works. Indicate how to order the introduction, which existing observation to move forward, what the opening visual should demonstrate if useful, and which secondary detail to shorten or relocate. Distinguish what editing can fix from what still needs evidence. Never manufacture urgency, novelty or an author promise.
 - **Verify.** Reconstruct the most decision-relevant number or reasoning step where possible. Use a compact table for alternatives or missing controls when helpful. If precise reconstruction is impossible, name the missing data and avoid a false accusation.
 - **Prioritize.** Rank up to three revisions by their likely effect on the verdict. For each, specify the smallest useful change, what to hold fixed and which outcome would change the claim. A wording fix can take precedence over a new experiment.
 - **Avoid wasted work.** Name plausible objections the supplied evidence already resolves when that saves the author time. Distinguish genuine blockers from optional follow-up. Do not invent a fatal flaw or a mandatory experiment.
@@ -48,6 +48,8 @@ For the user's own private pre-submission Full or Deep Review, append a separate
 ## Audit a critique · 复核评语
 
 If the user is finalizing comments, lead with material corrections and whether they change the recommendation. Quote only the necessary fragment in the authorized session. Keep any defensible point even when the rest of a sentence fails.
+
+For a criticism of motivation or clarity, use the [narrative guide](narrative.md). Locate the missing premise and its consequence. If a later passage answers it, narrow the criticism to presentation or withdraw it. A claim about how all readers will react needs particular caution.
 
 When an audit and a sendable revision are both requested, default to two blocks. Put evidence and short calculations in one table row per point. Then give only the remaining author-facing concerns, usually one compact paragraph per issue, about 80–160 Chinese characters or 40–80 English words each. Avoid a third recap.
 
@@ -71,3 +73,5 @@ If all major comments hold, say so. Do not rewrite for the sake of sounding diff
 For a paired comparison, name the shared constraint first. Give each work the strongest case supported by its own data. If the metrics or platforms are incomparable, report the conditional trade-off. A forced ranking is unnecessary. For a reply, record the earlier concern, new evidence, remaining scope and impact. Keep a promised experiment distinct from evidence in hand.
 
 For bilingual output, match the scope, units, hedging and decision strength in both versions. In particular, “not established by this comparison” means “这组对照尚不足以证明”, never “方法无效”.
+
+When reassessing a rewritten introduction, distinguish an existing result made visible, a new factual premise and a reduced promise. A clarification can fully resolve a presentation concern. Reassess the value of what remains under the revised promise.

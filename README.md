@@ -4,13 +4,19 @@
 
 A Codex skill for reviewing computer systems research and checking the reviews themselves. It supports English and Chinese, with specific guidance for architecture, EDA, AI infrastructure, storage and edge systems.
 
-**v0.3 · Testing preview**  ·  [简体中文](README.zh-CN.md)  ·  [Try a review](examples/paper-review/paper.md)  ·  [Privacy](docs/privacy.md)
+**v0.4 · Public preview**  ·  [简体中文](README.zh-CN.md)  ·  [Download v0.4](https://github.com/junbinren/ReviewLens/archive/refs/tags/v0.4.zip)  ·  [Try a review](examples/paper-review/paper.md)  ·  [Privacy](docs/privacy.md)
 
 ## Full Review is the default
 
 “Review this paper” produces a seven-field report. After the overview and brief lists, the main discussion explains the verdict and gives each strength and weakness its own evidence and implications. For private feedback on your own draft, a separate section prioritizes revisions. Only explicitly requested triage uses Quick Review.
 
-Version 0.3 asks what an achievable alternative could deliver, which effects the controls identify, what the full system costs and which contributions survive uncertainty. It preserves the earlier safeguards for fair criticism and confidential material.
+## New in v0.4 · Research Significance & Narrative Review
+
+**If every technical result holds, what changes for practice or understanding?** Full Review now addresses this question in the main discussion. It compares the opening and main figures with the strongest case the full paper supports. The review distinguishes limited value, an unsupported premise, a missing design rationale and a good result buried in the paper. The technical checks on controls, alternatives and full system costs still apply.
+
+On your own draft the private **Story and Positioning Analysis** suggests a defensible opening, which observation to move forward and what the main figure should help the reader see. It separates improvements possible with existing material from claims that need new evidence.
+
+Try the new [alarm recorder exercise](examples/alarm-order/input.md). Four short manuscripts report the same technical result under different operating conditions. See which conditions change your judgment.
 
 ## A review in four lines
 
@@ -41,7 +47,7 @@ For complete manuscripts, typical Chinese lengths are 1,800–3,500 characters f
 
 **Start with a fictional example.** For a real submission, establish that the applicable rules allow the material to be processed by the chosen model and environment before sharing or opening it. The skill works in the current session, which may use cloud inference.
 
-1. On GitHub, choose **Code → Download ZIP** and extract the archive, or run `git clone https://github.com/junbinren/ReviewLens.git`.
+1. Download and extract the [v0.4 ZIP](https://github.com/junbinren/ReviewLens/archive/refs/tags/v0.4.zip) or run `git clone --branch v0.4 --depth 1 https://github.com/junbinren/ReviewLens.git ReviewLens-v0.4`.
 2. Open the folder containing this README in Codex. Check the [skill instructions](skills/reviewlens/SKILL.md) and [privacy rules](docs/privacy.md).
 3. Start a fresh session and paste the prompt below. No skill installation is needed.
 
@@ -55,9 +61,11 @@ After the review, compare it with the [worked answer](examples/stencil/expected.
 
 **For repeated use**, copy only the [reviewlens folder](skills/reviewlens/) into the skills directory configured for your Codex installation. For a setup using `~/.codex/skills/`, the entry point should be `~/.codex/skills/reviewlens/SKILL.md`. Keep the subfolders. Check for an existing installation before copying. Start a fresh session if needed and invoke `$reviewlens`.
 
+**Upgrading from v0.3?** Back up local edits and update the entire skill folder. Check that `SKILL.md` says v0.4 and that `references/narrative.md` is present.
+
 The skill consists of Markdown and YAML. It ships no executable scripts, service, model backend, credentials or telemetry. The current host supplies document-reading capabilities. No additional API key is needed by the skill.
 
-## Practice cases
+## Eight practice cases
 
 All inputs and answers are fictional. Read the input first. Open the worked answer after forming a judgment. Numerical agreement alone is insufficient if the conclusion ignores a control.
 
@@ -70,12 +78,16 @@ All inputs and answers are fictional. Read the input first. Open the worked answ
 | Audit claims about two telemetry runs | [Data and critique](examples/transit/input.md) | [Audit](examples/transit/expected.md) |
 | Reassess a routing revision | [Revision and reply](examples/routing-reply/input.md) | [Author feedback](examples/routing-reply/expected.md) |
 | Select a field recorder | [Deployment contract](examples/field-recorder/input.md) | [Decision](examples/field-recorder/expected.md) |
+| Assess four motivations for the same device (Chinese) | [Alarm recorder](examples/alarm-order/input.md) | [Judgments and rewrite](examples/alarm-order/expected.md) |
 
-For a blind trial, start in a fresh session with only the four skill files and the selected input. Keep the README, documentation and worked answers outside that session. Read the [historical v0.2 trials](docs/blind-tests.md) only after delivery.
+For a blind trial, start in a fresh session with only the five skill files and the selected input. Keep the README, documentation and worked answers outside that session. Read the [historical v0.2 trials](docs/blind-tests.md) only after delivery.
 
 For an installed skill, try these prompts from the project root.
 
 ```text
+$reviewlens Assess the motivation, contribution and opening figure in
+examples/alarm-order/input.md. Use only this exercise and the skill.
+
 $reviewlens Write a full review of examples/paper-review/paper.md.
 Check the claimed rates. Use only that input. Leave the score unset.
 
@@ -92,10 +104,10 @@ ReviewLens asks the model to seek counterevidence and show the scope of a conclu
 - [v0.2 blind trials and their limits](docs/blind-tests.md)
 - [How to write a fair review](docs/review-principles.md)
 - [Data handling and boundaries](docs/privacy.md) · [Security reporting](SECURITY.md)
-- [Evidence checks](skills/reviewlens/references/evidence.md) · [Review formats](skills/reviewlens/references/comments.md)
+- [Research value and narrative](skills/reviewlens/references/narrative.md) · [Evidence checks](skills/reviewlens/references/evidence.md) · [Review formats](skills/reviewlens/references/comments.md)
 
 ## Origins and license
 
 ReviewLens draws methodological inspiration from [mikutyan4/P-Accept](https://github.com/mikutyan4/P-Accept), especially score-free first reads, evidence checks and order-aware comparison. The package is self-contained. No upstream software is bundled or invoked. The examples were written specifically for this project.
 
-Original ReviewLens material is available under the [MIT License](LICENSE). See the [release checklist](docs/release-checklist.md) for the distribution contents and testing scope.
+The [methodology](docs/methodology.md) credits the writing and figure guides that informed v0.4. Original ReviewLens material is available under the [MIT License](LICENSE). See the [release checklist](docs/release-checklist.md) for the distribution contents and testing scope.

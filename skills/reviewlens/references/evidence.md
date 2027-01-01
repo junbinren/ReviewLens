@@ -4,15 +4,16 @@ Use the relevant checks selectively. An audit of one comment rarely needs a full
 
 ## 1. Identify the claim under review
 
-Pin down the strongest sentence the paper actually defends. Separate its layers.
+Pin down the strongest sentence the paper actually defends. Use the [narrative guide](narrative.md) to separate what the opening promises, what the full paper establishes and what a reviewer infers. Then check the relevant layers.
 
 | Layer | Evidence to locate | A useful boundary |
 | --- | --- | --- |
-| Problem | Who pays the cost, how often, under what constraints | A large share of one stage may be a small share of a request. |
+| Problem | Who faces the obstacle, under which conditions, with what consequences | A large share of one stage may be a small share of a request. An uncommon failure may still invalidate a guarantee. |
+| Motivation | Best available response, remaining gap, observation that suggests the design | A new mechanism can be effective even when its necessity is uncertain. |
 | Capability | What information or resource becomes available, and when | A decision cannot use a future observation unless prediction and its cost are included. |
 | Result | Numerator, denominator, workload, configuration and uncertainty | A matched improvement can stand even when its explanation is incomplete. |
 | Attribution | Which variables changed together | Adding a feature last only measures its gain given the earlier choices. |
-| Relevance | Which limit the result crosses | Quantify the effect on a constraint the paper cares about. |
+| Relevance | Which limit, choice, belief or explanation changes | When the outcome is knowledge, state what the evidence now lets a reader distinguish. |
 | Reach | Domain, input range and counterexamples | A targeted solution need not serve an application the paper excludes. |
 
 For each decisive point, use a compact evidence record if useful.
@@ -103,8 +104,8 @@ An evidence status describes how well the point is known. Severity describes wha
 
 | Weight | Test | Where it belongs |
 | --- | --- | --- |
-| Critical / 核心缺陷 | The essential result fails or the only claimed capability has no valid demonstration. Narrowing would abandon the objective. | Lead with the direct conflict or indispensable missing evidence. Distinguish the two. |
-| Major / 重要不足 | A material attribution, comparison or deployment conclusion remains unsettled, while a useful finding survives. | Explain that finding and the smallest decisive correction or test. |
+| Critical / 核心缺陷 | The essential result fails, the sole claimed capability has no valid demonstration, or the sole premise for its value is contradicted. Narrowing would abandon the objective. | Lead with the direct conflict or indispensable missing evidence. Distinguish the two. Check for an independent contribution first. |
+| Major / 重要不足 | A central claim about significance, the design rationale, attribution, comparison or use remains unsettled, or the framing materially misrepresents the supported contribution. | Name the affected decision, the surviving finding and the smallest decisive correction or test. |
 | Minor / 次要问题 | Precision, wording or reproducibility can improve without moving the main decision. | Mention once, separately if helpful. Keep it out of the rejection rationale. |
 | Optional / 可选建议 | The proposed work extends the stated scope or serves a different objective. | Omit unless requested. |
 
@@ -113,6 +114,8 @@ Do not mechanically convert labels into a score. A severe consequence with uncer
 **One cause, one objection.** If the same missing observation affects three sentences, explain its consequences together. If an author has narrowed a claim, reassess its remaining value before repeating an earlier demand. An empty list of major issues is a legitimate result.
 
 ## 7. Decide consistently
+
+Technical validity and significance are separate judgments. Correct results of limited consequence can justify a negative recommendation when the review explains the applicable standard and the strongest surviving contribution. Give clear credit when the paper changes an important decision or belief. Assess whether the main story conveys that change faithfully. A stylistic preference alone carries no decision weight.
 
 - Compare authorized works against the same decision criterion. Use neutral names when practical. Check whether changing presentation order alters the reasoning. A second pass by the same reviewer supplies no independent vote.
 - Evaluate what remains if a disputed interpretation is removed. Give a gap weight in proportion to the claims it affects. Never add penalties just because the same issue appears in several sections.

@@ -2,6 +2,14 @@
 
 [English overview](../README.md) · [中文首页](../README.zh-CN.md)
 
+## Judge the question as well as the answer · 判断问题是否值得解决
+
+Use [research value and narrative](../skills/reviewlens/references/narrative.md) to assess what the paper allows someone to do or understand. A rigorous negative result may substantially change a design choice. A large percentage improvement may leave the stated obstacle untouched. Make that connection explicit in the overall assessment, even when the experiments are sound.
+
+“动机不够好”可能指四件事。若现有证据表明即使解决也改变不了目标决策，解释为什么贡献有限，并检查是否另有知识价值。若缺少判断影响的前提，指出哪条事实尚待建立。若问题成立但设计选择跳了一步，说明读者还需要看到什么区别。若后文已有答案，给足肯定并建议前移。
+
+**虚构评语示例。** “引言只说记录更多信息便于维护。读到附录 A 我才理解，两个需要采取不同动作的故障会留下完全相同的旧记录。表 1 已覆盖这两种情况。我会用这个例子引出新设计，保留现有实验。”这条意见把读者的误解、证据位置和无需补测的理由连在了一起。
+
 ## Give credit precisely · 优点要写具体
 
 A useful strength names a design decision, the alternative it rules out and the evidence that matters. Explain why holding a variable fixed changes the interpretation.
@@ -28,8 +36,8 @@ Choose the smallest intervention that changes the conclusion. Ask for a unit or 
 
 | Weight | Which decision changes? | 怎么写 |
 | --- | --- | --- |
-| Critical · 核心缺陷 | The primary capability has no valid demonstration or conflicts with the evidence. | 说清哪条必要条件失效，区分已经被推翻和缺少证明。 |
-| Major · 重要不足 | A substantial mechanism or comparison is unresolved. Useful results remain. | 保留已经成立的部分，只要求区分两种解释的最小证据。 |
+| Critical · 核心缺陷 | The sole capability lacks a valid demonstration, or the evidence defeats the essential result or its only rationale. | 说清哪条必要条件失效，区分已经被推翻和缺少证明，检查有无独立价值。 |
+| Major · 重要不足 | A consequential premise, rationale, comparison or interpretation is unresolved or materially misrepresented. | 保留成立的部分，说明更正主张、澄清前提或补充哪项证据能改变判断。 |
 | Minor · 次要问题 | Clarification improves precision but leaves the main decision intact. | 单列一句或并入相关段落，不据此拒稿。 |
 | Optional · 可选建议 | The request would explore a different goal. | 默认不列，作者主动征求拓展意见时再提。 |
 
@@ -61,6 +69,6 @@ A serious flaw can deserve an entire paragraph. Several cosmetic preferences may
 
 For an author's own draft, finish the formal assessment first. Then separate the best contribution to protect, the headline result to verify, up to three decisive revisions in priority order and any counterproductive requests to avoid. State what each test could change. Leave private advice out of a formal third-party report.
 
-针对本人投稿前自查，先独立完成正式评审，再单列建议。说明最值得保留的贡献、核心数字能复核到哪一步、最应优先投入的修改，以及原文已经解答的潜在质疑。若只改措辞就能解决，不要求多做实验。只要正式表单时省略附加建议，交给作者的评语不包含评审专用字段。
+针对本人投稿前自查，先独立完成正式评审，再单列建议。用“论文叙事与贡献定位”说明当前主线、最弱的衔接和最值得保留的贡献，给出有依据的引言组织与主图建议。接着交代核心数字或推理能核到哪一步、最应优先投入的修改，以及原文已经解答的潜在质疑。若只改措辞就能解决，不要求多做实验。只要正式表单时省略附加建议，交给作者的评语不包含评审专用字段。
 
 [Seven-field format and audit worksheet · 七栏模板和复核表](../skills/reviewlens/references/comments.md)

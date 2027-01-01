@@ -34,8 +34,10 @@ The host decides which tools exist and how access is enforced. ReviewLens cannot
 
 ## Paper-free alternative · 无稿件检查表
 
-1. What exact claim is being made? 作者实际承诺了什么？
-2. Where is the strongest supporting or opposing evidence? 最强的支持证据与反证分别在哪里？
-3. Do the numbers share the same denominator and boundary? 分母、配置和测量范围是否一致？
-4. What survives if the disputed explanation is removed? 去掉尚存争议的解释后，还有什么贡献成立？
-5. Which single clarification could change the decision? 哪条澄清足以改变判断？
+1. Which problem matters to whom, and what choice or understanding would change? 问题影响谁，解决后能改变什么决策或认识？
+2. What is still unresolved by existing options, and why might the proposed idea help? 现有方法还缺什么，为什么这项设计可能有效？
+3. Do the opening, main figures and full argument support the same claim? 开篇、主图和全文是否在回答同一个问题？
+4. Where is the strongest supporting or opposing evidence? 最强的支持证据与反证分别在哪里？
+5. Do the numbers share the same denominator and boundary? 分母、配置和测量范围是否一致？
+6. What survives if the disputed explanation is removed? 去掉尚存争议的解释后，还有什么贡献成立？
+7. Which single clarification could change the decision? 哪条澄清足以改变判断？

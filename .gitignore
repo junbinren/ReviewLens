@@ -35,6 +35,9 @@
 !/examples/field-recorder/
 !/examples/field-recorder/input.md
 !/examples/field-recorder/expected.md
+!/examples/alarm-order/
+!/examples/alarm-order/input.md
+!/examples/alarm-order/expected.md
 !/skills/
 !/skills/reviewlens/
 !/skills/reviewlens/SKILL.md
@@ -43,3 +46,4 @@
 !/skills/reviewlens/references/
 !/skills/reviewlens/references/evidence.md
 !/skills/reviewlens/references/comments.md
+!/skills/reviewlens/references/narrative.md
